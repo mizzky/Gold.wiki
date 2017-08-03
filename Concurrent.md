@@ -1,25 +1,35 @@
-並行処理ユーティリティ(Concurrent Utilities)
-カウンティングセマフォ
-CyclicBarrier
+### 並行処理ユーティリティ(Concurrent Utilities)<br>
+* カウンティングセマフォ
+
+
+***
+### CyclicBarrier<br>
 並行処理を行っている各スレッドの足並みをそろえる
+* トリップ（各スレッドの足並みが揃い、バリアを通過する）
+***
 
-トリップ（各スレッドの足並みが揃い、バリアを通過する）
-CopyOnWriteArrayList
-リストの操作（addとか）の際にConcurrentModificationExceptionをスローしない
-変更操作が行われるときにリストのコピーに変更操作を行う->配列のサイズが大きいとオーバーヘッドが大きくなるため、
+### CopyOnWriteArrayList<br>
+* リストの操作（addとか）の際にConcurrentModificationExceptionをスローしない<br>
+* 変更操作が行われるときにリストのコピーに変更操作を行う->配列のサイズが大きいとオーバーヘッドが大きくなるため、<br>
 CopyOnWriteArrayListは適さない
-Executorフレームワーク
 
-スレッドプールを利用した並列処理実行のためのフレームワーク。 「ExecutorService」インターフェースと「ScheduledExecutorService」の二つのインターフェース
+***
 
-ExecutorService 
-
-タスクの終了管理
-タスクの進行状況を管理する
-
-ScheduledExecutorService 
+### Executorフレームワーク
+ スレッドプールを利用した並列処理実行のためのフレームワーク。
+「ExecutorService」インターフェースと「ScheduledExecutorService」の二つのインターフェース<br>
+<br>
+ExecutorService
+<br>
+* タスクの終了管理
+* タスクの進行状況を管理する
+<br>
+ScheduledExecutorService
+<br>
 * タスクのスケジュール管理に関する機能
-Fork/Join
 
-WorkStealingアルゴリズム
+<hr>
+
+### Fork/Join
+* WorkStealingアルゴリズム<br>
 ある程度の規模にならないと並列処理によるオーバーヘッドのほうが大きいかも。。。
