@@ -6,6 +6,9 @@
 ### CyclicBarrier<br>
 並行処理を行っている各スレッドの足並みをそろえる
 * トリップ（各スレッドの足並みが揃い、バリアを通過する）
+CyclicBarrier
+
+ - public int await() ::すべてのパーティーがawait()を呼び出すまで待機する。これによって足並みをそろえられる。 
 ***
 
 ### CopyOnWriteArrayList<br>
