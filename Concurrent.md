@@ -8,7 +8,7 @@
 * トリップ（各スレッドの足並みが揃い、バリアを通過する）
 CyclicBarrier
 
- - public int await() ::すべてのパーティーがawait()を呼び出すまで待機する。これによって足並みをそろえられる。 
+ 【public int await()】:すべてのパーティーがawait()を呼び出すまで待機する。これによって足並みをそろえられる。 
 ***
 
 ### CopyOnWriteArrayList<br>
