@@ -39,5 +39,15 @@ class Outer{
   }
 }
 ```
-
+匿名クラスの定義例  
+```
+void method(){
+  MyInner obj = new MyInner(){
+    public void methodA(){
+      System.out.println("methodA");
+    }
+  };
+  obj.methodA();//匿名クラスのメソッド呼び出し
+}
+```
 
